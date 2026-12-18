@@ -1,0 +1,11 @@
+{
+  "name": "简账 · My Ledger",
+  "short_name": "简账",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#f5f5f7",
+  "description": "简洁、私密的个人记账工具",
+  "icons": []
+}
